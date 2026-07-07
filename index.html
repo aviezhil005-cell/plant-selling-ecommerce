@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sprout & Co. | Premium Plants & Botanical Goods</title>
+  
+  <!-- SEO & Styling Links -->
+  <meta name="description" content="Explore Sprout & Co.'s curated selection of healthy, premium indoor plants. Easy filters, detailed care guides, and personalized watering schedules.">
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Google Fonts Prefetch & Preload -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header & Navigation
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#" class="logo">
+        <ion-icon name="leaf-outline" class="logo-icon"></ion-icon>
+        Sprout <span>& Co.</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#shop">Shop Plants</a></li>
+          <li><a href="#garden">My Care Dashboard</a></li>
+          <li><a href="#about">Our Greenhouse</a></li>
+          <li><a href="#care">Care Guide</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <ion-icon name="search-outline" class="search-icon"></ion-icon>
+          <input type="text" id="search-bar" class="search-input" placeholder="Search plant species...">
+        </div>
+        
+        <button class="icon-btn" id="cart-toggle" aria-label="Open Shopping Cart">
+          <ion-icon name="cart-outline"></ion-icon>
+          <span class="cart-count" id="cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       Hero Section
+       ========================================================================== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1><span>Welcome to Sprout & Co.</span>Bring the Outdoors,<br>Into Your Space</h1>
+        <p>Elevate your home and office with our premium, hand-raised houseplants. We select, package, and ship every plant with absolute care to guarantee they arrive happy and healthy.</p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-primary">
+            Explore Botanical Collection
+            <ion-icon name="arrow-forward"></ion-icon>
+          </a>
+          <a href="#garden" class="btn btn-secondary">
+            View Live Care Dashboard
+            <ion-icon name="sparkles-outline"></ion-icon>
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-showcase">
+        <div class="hero-circle"></div>
+        <div class="hero-img-card">
+          <img src="images/hero_banner.jpg" alt="Beautifully styled luxury living room filled with plants">
+        </div>
+        <div class="hero-badge">
+          <div class="hero-badge-icon">
+            <ion-icon name="ribbon-outline"></ion-icon>
+          </div>
+          <div class="hero-badge-text">
+            <h4>100% Quality Guarantee</h4>
+            <p>30-Day Healthy Plant Guarantee</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Shop Catalog Section
+       ========================================================================== -->
+  <section class="shop-section" id="shop">
+    <div class="container">
+      <div class="shop-header">
+        <div>
+          <h2>Explore Our Collection</h2>
+          <p>Carefully selected varieties ideal for any indoor setting.</p>
+        </div>
+        
+        <div class="sort-container">
+          <span style="font-size: 0.9rem; color: var(--text-secondary); font-weight: 500;">Sort By:</span>
+          <div class="select-wrapper">
+            <select id="sort-select">
+              <option value="featured">Featured Favorites</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shop Content Grid -->
+      <div class="shop-grid">
+        
+        <!-- Sidebar Filters -->
+        <aside class="filters-sidebar">
+          
+          <!-- Care Difficulty Filter -->
+          <div class="filter-group">
+            <h3>Care Difficulty</h3>
+            <div class="filter-options">
+              <label class="checkbox-label">
+                <input type="checkbox" name="difficulty" value="easy">
+                Easy Care (Beginner)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="difficulty" value="hard">
+                Intermediate & Collector
+              </label>
+            </div>
+          </div>
+
+          <!-- Light Requirements Filter -->
+          <div class="filter-group">
+            <h3>Sunlight Requirement</h3>
+            <div class="filter-options">
+              <label class="checkbox-label">
+                <input type="checkbox" name="light" value="low">
+                Low Light
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="light" value="medium">
+                Medium Indirect Light
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="light" value="bright-indirect">
+                Bright Indirect Light
+              </label>
+            </div>
+          </div>
+
+          <!-- Pet Safety Filter -->
+          <div class="filter-group">
+            <h3>Pet & Child Safety</h3>
+            <div class="filter-options">
+              <label class="checkbox-label">
+                <input type="checkbox" name="safety" value="pet-friendly">
+                Pet Safe (Non-toxic)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="safety" value="toxic">
+                Toxic if Ingested
+              </label>
+            </div>
+          </div>
+
+          <!-- Plant Size Filter -->
+          <div class="filter-group">
+            <h3>Plant Size</h3>
+            <div class="filter-options">
+              <label class="checkbox-label">
+                <input type="checkbox" name="size" value="small">
+                Small Desktop (under 12")
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="size" value="medium">
+                Medium Tabletop (12" - 24")
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="size" value="large">
+                Large Floor (over 24")
+              </label>
+            </div>
+          </div>
+
+          <!-- Reset Filter Options -->
+          <button class="reset-filters-btn" id="reset-filters">
+            <ion-icon name="refresh-outline" style="vertical-align: middle; margin-right: 0.3rem;"></ion-icon>
+            Reset Filters
+          </button>
+        </aside>
+
+        <!-- Product Grid Catalog -->
+        <main class="products-grid-container">
+          <div class="products-grid" id="products-grid">
+            <!-- Dynamic JavaScript Plant Cards will render here -->
+          </div>
+        </main>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       My Garden care Dashboard Simulation
+       ========================================================================== -->
+  <section class="garden-section" id="garden">
+    <div class="container">
+      <div class="garden-header">
+        <h2>My Garden Care Dashboard</h2>
+        <p>A live simulator tracking watering requirements of your adopted plants. Water them before they dry out!</p>
+      </div>
+
+      <div class="garden-grid" id="garden-grid">
+        <!-- Dynamic Virtual Garden items loaded here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Slide-out Drawer Cart
+       ========================================================================== -->
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    
+    <!-- Cart Header -->
+    <div class="cart-header">
+      <h2><ion-icon name="basket-outline"></ion-icon> Shopping Bag</h2>
+      <button class="cart-close-btn" id="cart-close" aria-label="Close Shopping Cart">
+        <ion-icon name="close"></ion-icon>
+      </button>
+    </div>
+
+    <!-- Weather/Insulated alert bar -->
+    <div class="shipping-alert">
+      <ion-icon name="thermometer-outline" class="shipping-alert-icon"></ion-icon>
+      <span><strong>Winter Notice:</strong> Free insulated thermal wrap added to orders!</span>
+    </div>
+
+    <!-- Cart Items list -->
+    <div class="cart-items-list" id="cart-items-list">
+      <!-- Dynamic cart items will render here -->
+    </div>
+
+    <!-- Cart Footer Summary & Checkout -->
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span class="cart-total-label">Subtotal</span>
+        <span class="cart-total-val" id="cart-total">$0.00</span>
+      </div>
+      <button class="checkout-btn" id="checkout-btn">
+        Secure Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Product Details Modal overlay
+       ========================================================================== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Product Details">
+        <ion-icon name="close"></ion-icon>
+      </button>
+      <div class="modal-grid">
+        <!-- Populated via Javascript dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Footer Section
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Sprout <span>& Co.</span></h3>
+        <p>Curating green spaces and supporting plant parents with healthy species and premium care supplies.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="#" class="social-btn" aria-label="Pinterest"><ion-icon name="logo-pinterest"></ion-icon></a>
+        </div>
+      </div>
+      
+      <div class="footer-links-group">
+        <h4>Greenhouse</h4>
+        <ul>
+          <li><a href="#shop">Indoor Plants</a></li>
+          <li><a href="#shop">Rare Varieties</a></li>
+          <li><a href="#shop">Planters & Ceramic Pots</a></li>
+          <li><a href="#shop">Soil & Fertilizer</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">30-Day Plant Guarantee</a></li>
+          <li><a href="#">Shipping FAQ & Weather Delays</a></li>
+          <li><a href="#">Contact Support</a></li>
+          <li><a href="#">Order Tracking</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Care Guides</h4>
+        <ul>
+          <li><a href="#garden">Watering schedule tracker</a></li>
+          <li><a href="#">Repotting 101 Guide</a></li>
+          <li><a href="#">Diagnose My Plant</a></li>
+          <li><a href="#">Pet Safe Plant Guide</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Sprout & Co. All rights reserved. Locally raised, safely shipped.</p>
+      <p>Made for Plant Lovers worldwide.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Scripts Loader
+       ========================================================================== -->
+  <!-- Ionicons Loading -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  
+  <!-- Controller Script -->
+  <script src="app.js"></script>
+</body>
+</html>
